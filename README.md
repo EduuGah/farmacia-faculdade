@@ -30,23 +30,6 @@ Interface responsiva feita em **Bootstrap 5**.
 
 ---
 
-## 🗂 Estrutura do Projeto
-
-.
-├─ app.py                  # Arquivo principal Flask
-├─ models.py               # Modelos SQLAlchemy (separado ou no app.py)
-├─ requirements.txt        # Dependências do projeto
-├─ templates/
-│  ├─ base.html
-│  ├─ dashboard.html
-│  ├─ medicamentos.html
-│  ├─ movimentacoes.html
-│  └─ login.html
-└─ static/
-   └─ (css/js se necessário)
-
----
-
 ## ⚙️ Pré-Requisitos
 
 - Python 3.9 ou superior
