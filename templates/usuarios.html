@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Usuários{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="text-primary">Usuários</h2>
+    <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">Voltar ao Dashboard</a>
+</div>
+
+<table class="table table-striped table-hover table-bordered align-middle">
+    <thead class="table-dark text-center">
+        <tr>
+            <th>Nome</th>
+            <th>Usuário</th>
+            <th>Função</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for user in usuarios %}
+        <tr class="{% if user.role == 'admin' %}table-info{% endif %}">
+            <td>{{ user.nome }}</td>
+            <td>{{ user.username }}</td>
+            <td class="text-center">{{ user.role|capitalize }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h2 class="mb-4">Bem-vindo, <span class="text-primary">{{ user.nome }}</span>!</h2>
+
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+        <!-- Botão Medicamentos -->
+        <a href="{{ url_for('medicamentos_page') }}"
+            class="btn btn-lg btn-primary shadow-sm p-3 d-flex align-items-center justify-content-center"
+            style="width: 200px;">
+            <i class="bi bi-capsule me-2"></i> Medicamentos
+        </a>
+
+        <!-- Botão Movimentações -->
+        <a href="{{ url_for('movimentacoes_page') }}"
+            class="btn btn-lg btn-secondary shadow-sm p-3 d-flex align-items-center justify-content-center"
+            style="width: 200px;">
+            <i class="bi bi-arrow-left-right me-2"></i> Movimentações
+        </a>
+
+        <!-- Botão Usuários -->
+        <a href="{{ url_for('usuarios_page') }}"
+            class="btn btn-lg btn-info shadow-sm p-3 d-flex align-items-center justify-content-center"
+            style="width: 200px;">
+            <i class="bi bi-people me-2"></i> Usuários
+        </a>
+
+    </div>
+</div>
+{% endblock %}
